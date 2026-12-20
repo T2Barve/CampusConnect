@@ -1,7 +1,3 @@
-<img width="1817" height="897" alt="Screenshot 2026-12-20 113607" src="https://github.com/user-attachments/assets/bb1ab713-ea0a-45d3-9a9d-d9e3d2711eec" />
-<img width="1833" height="973" alt="Screenshot 2026-12-20 113459" src="https://github.com/user-attachments/assets/c2e59bb6-cb2f-442f-bb61-60a7b0a77084" />
-<img width="1835" height="993" alt="Screenshot 2026-12-20 113430" src="https://github.com/user-attachments/assets/2443bba9-8638-4131-a2c1-0235fb1dade9" />
-<img width="1842" height="883" alt="Screenshot 2026-12-20 113422" src="https://github.com/user-attachments/assets/a85be587-8450-4adb-a93e-78a14df332b6" />
 # CampusConnect — College Management Portal
 
 CampusConnect is a MERN college management application that brings campus events, notices, activities, and student registrations into one place. Students can browse and register for events; administrators can manage campus content and review students and registrations.
@@ -160,10 +156,12 @@ The script covers authentication, role checks, capacity, duplicate registration,
 
 Real screenshots or a demonstration recording have not been added yet. Add them only after manually verifying the running application; do not treat these placeholders as evidence.
 
-- Login and registration: **TODO — add verified screenshot**
-- Student dashboard and event registration: **TODO — add verified screenshot**
-- Admin content management: **TODO — add verified screenshot**
-- Demonstration link: **TODO — add after recording and publishing**
+- Login and registration: 
+- Student dashboard and event registration: 
+<img width="1817" height="897" alt="Screenshot 2026-12-20 113607" src="https://github.com/user-attachments/assets/bb1ab713-ea0a-45d3-9a9d-d9e3d2711eec" />
+<img width="1833" height="973" alt="Screenshot 2026-12-20 113459" src="https://github.com/user-attachments/assets/c2e59bb6-cb2f-442f-bb61-60a7b0a77084" />
+<img width="1835" height="993" alt="Screenshot 2026-12-20 113430" src="https://github.com/user-attachments/assets/2443bba9-8638-4131-a2c1-0235fb1dade9" />
+<img width="1842" height="883" alt="Screenshot 2026-12-20 113422" src="https://github.com/user-attachments/assets/a85be587-8450-4adb-a93e-78a14df332b6" />
 
 ## AI development experience — Code0
 
